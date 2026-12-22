@@ -54,6 +54,14 @@ I enjoy exploring new technologies, improving my programming skills, and turning
 
 ## 🚀 Featured Projects
 
+### 🏫 [ClubHub – Campus Club Web App](https://niat-clubhub-354941033939.us-west1.run.app/#/dashboard)
+
+A live web application for the ClubHub project.
+
+- Explore the ClubHub dashboard.
+- Visit the deployed application.
+- 🔗 [Open Live Application](https://niat-clubhub-354941033939.us-west1.run.app/#/dashboard)
+
 ### 🆘 [RescueGrid AI](https://github.com/jeevanabhi-r/RescueGrid-AI)
 
 An emergency supply-chain simulation that prioritizes relief requests, plans deliveries, and replans when roads, vehicles, or inventory are disrupted.

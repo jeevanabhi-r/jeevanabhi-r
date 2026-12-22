@@ -1,6 +1,6 @@
 # Hi, I'm Rageni Jeevan Abhi 👋
 
-### B.Tech Student (AI & ML) | Full-Stack Developer | Aspiring Software&#x20;
+### B.Tech Student (AI & ML) | Full-Stack Developer | Aspiring Software Engineer
 
 I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning, passionate about full-stack development, AI-powered applications, and building practical solutions to real-world problems.
 
@@ -10,9 +10,9 @@ I enjoy exploring new technologies, improving my programming skills, and turning
 
 ## 🌐 Connect With Me
 
-
-\
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeevanabhi-r)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jeevan-abhi-rageni-39b196371)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jeevanabhi.r)
 
 ---
 
@@ -32,23 +32,23 @@ I enjoy exploring new technologies, improving my programming skills, and turning
 
 ### Programming Languages
 
-
-
-
-\
-
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Web Development
 
-
-\
-
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### Tools & Platforms
 
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
@@ -86,13 +86,7 @@ A digital privacy companion that helps users understand privacy risks and build 
 
 ---
 
-## 👀 Profile Visitors
-
-
-
----
-
-### 💬 My Journey
+## 💬 My Journey
 
 *Learning, building, experimenting, and growing every day.*
 

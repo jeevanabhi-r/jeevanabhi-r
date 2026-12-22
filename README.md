@@ -54,12 +54,21 @@ I enjoy exploring new technologies, improving my programming skills, and turning
 
 ## 🚀 Featured Projects
 
+### 🏥 [SGN Hospital – Hospital Appointment Booking](https://sgnhospital.com)
+
+A full-stack hospital appointment booking platform designed to help patients connect with hospitals and book appointments online.
+
+- Online hospital appointment booking.
+- Digital platform for managing appointment requests.
+- Designed as a solution that can support hospital appointment workflows.
+- 🔗 [Visit Live Website](https://sgnhospital.com)
+
 ### 🏫 [ClubHub – Campus Club Web App](https://niat-clubhub-354941033939.us-west1.run.app/#/dashboard)
 
-A live web application for the ClubHub project.
+A web application built around campus clubs and their activities.
 
 - Explore the ClubHub dashboard.
-- Visit the deployed application.
+- Access the deployed application.
 - 🔗 [Open Live Application](https://niat-clubhub-354941033939.us-west1.run.app/#/dashboard)
 
 ### 🆘 [RescueGrid AI](https://github.com/jeevanabhi-r/RescueGrid-AI)
